@@ -1,4 +1,4 @@
-<h1 align="center">Hola, MI nombre es Alejandro <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hola, Mi nombre es Luis Alejandro <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> SOBRE MI
 
@@ -6,11 +6,11 @@
 
 <br><br>
 
-- :school: Soy estudiante de Ingeniería de sistemas, en la universidad: http://www.unefa.edu.ve/
-- :technologist: Mi enfoque esta puesto principalmente, en el diseño UX/UI y el desarrollo Front End.
-- :computer: Soy una persona competitiva y que cuida mucho los detalles.
-- :student: En estos momentos me encuentro finalizando mi carrera y aprendiendo continuamente.
-- :thinking: Estoy abierto a nuevas oportunidades de trabajo, que me ayuden a fortalecer mis conocimientos y a obtener mas experiencia.
+- :school: Soy un Ingeniero de sistemas en espera de titulo de la universidad: http://www.unefa.edu.ve/
+- :technologist: Mi enfoque esta puesto principalmente, en el desarrollo de sistemas modernos con un apartado en el diseño UX/UI FrontEnd diferente a lo habitual, caracterizado por mi estilo y creatividad.
+- :computer: Soy una persona competitiva y que cuida mucho los detalles, centrando todo la atención en lograr objetivos y hacerlos destacar dejando una marca personal de creatividad en ellos.
+- :student: En estos momentos me encuentro en la espera de título y estoy abierto a nuevas oportunidades dónde pueda contribuir y hacer una diferencia.
+- :thinking: Hoy en día la tecnología se mueve muy rapido por lo que la adaptación a diferentes entornos y ambitos es muy importante, estoy siempre dispuesto a incursionar en nuevos proyectos.
 <br>
 
 ## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"> </picture> CONECTA CONMIGO
