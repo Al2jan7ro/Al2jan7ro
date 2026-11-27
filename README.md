@@ -1,61 +1,86 @@
-<h1 align="center">
-  Hola, soy Luis Alejandro 💻
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Hola GIF">
-</h1>
+<!-- Profile README — Al2jan7ro -->
 
----
-
-## ✨ Sobre Mí
+<h1 align="center">Hola, soy Alejandro 👋</h1>
 
 <p align="center">
-  <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="250px" alt="GIF Lateral">
-</p>
-
-- :school: **Ingeniero de Sistemas** en espera de título por la **UNEFA**.
-- :technologist: Apasionado por el **desarrollo web moderno** y el diseño **UI/UX**, siempre buscando un enfoque creativo y distintivo.
-- :computer: Competitivo, detallista y enfocado en entregar resultados que destaquen por su **calidad** y **creatividad**.
-- :student: Abierto a **nuevas oportunidades** donde pueda contribuir y marcar la diferencia.
-- :thinking: En **aprendizaje constante**, adaptándome rápidamente a nuevas tecnologías y entornos de desarrollo.
-
----
-
-## 🚀 Tecnologías y Herramientas
-
-Mi stack de desarrollo está enfocado en tecnologías modernas para crear aplicaciones **full-stack** robustas y con experiencias de usuario fluidas.
-
-### Lenguajes y Frameworks
-
-| Categoría | Tecnologías |
-| :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) |
-| **Lenguajes** | ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) |
-
-### Estilos y Animación
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=111111)
-
-### Diseño y Prototipado
-
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-
-### Herramientas y Entornos de Desarrollo
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078d7.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🌐 Conecta Conmigo
-
-Estoy siempre disponible para discutir proyectos, oportunidades o simplemente compartir ideas sobre desarrollo web. ¡No dudes en contactarme!
-
-<p align="center">
-  <a href="mailto:ialejandrog15@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/al2jan7ro"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Al2jan7ro"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.instagram.com/al2jan7ro/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"/></a>
+  <strong>Ingeniero de Sistemas · Desarrollador Web · UI/UX</strong>
 </p>
 
 <p align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Contribuciones"/>
+  <a href="https://al2jan7ro.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/al2jan7ro">LinkedIn</a> ·
+  <a href="mailto:ialejandrog15@gmail.com">Email</a>
+</p>
+
+---
+
+## Sobre mí
+
+Soy **Ingeniero de Sistemas y desarrollador web**, enfocado en crear experiencias digitales modernas, intuitivas y funcionales. Combino desarrollo frontend, diseño UI/UX y conocimientos de infraestructura para convertir ideas en soluciones útiles, cuidando tanto la experiencia de usuario como la calidad técnica.
+
+Me interesa construir productos digitales bien diseñados, aprender continuamente y utilizar herramientas de IA como apoyo en mi proceso de desarrollo.
+
+---
+
+## Tecnologías y herramientas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,nodejs,nestjs,threejs" alt="Tecnologías web" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,supabase,mysql,figma,ps,vercel,vscode" alt="Herramientas de desarrollo y diseño" />
+</p>
+
+**También:** GSAP · shadcn/ui · React Three Fiber · PostgreSQL · REST APIs · JWT · SEO · Responsive Design
+
+### Desarrollo con IA
+
+Integro asistentes y agentes de desarrollo como **OpenCode, Claude y Antigravity** para apoyar la investigación, planificación, implementación y revisión de código. La IA forma parte del flujo de trabajo; las decisiones técnicas y la validación siguen siendo responsabilidad del desarrollador.
+
+---
+
+## Proyectos destacados
+
+### [LaArquitectura](https://github.com/Al2jan7ro/L_Arquitectura)
+Sitio web para un estudio de arquitectura e ingeniería civil, con diseño responsive, animaciones y una experiencia visual cuidada.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · GSAP
+
+### [NAPVisor](https://github.com/Al2jan7ro/3D-Naps-Viewer)
+Visor interactivo de modelos 3D de NAP, con visualización de equipos, gestión de puertos y herramientas para organizar información técnica.
+
+**Stack:** Next.js · Three.js · React Three Fiber · TypeScript · Supabase
+
+### [Servitel Website](https://github.com/Al2jan7ro/Servitel-website)
+Experiencia web para un proveedor de internet, con visualizaciones interactivas, recursos 3D y herramientas para presentar servicios de conectividad.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Three.js · MapLibre
+
+### [Gavioty Pro](https://github.com/Al2jan7ro/Sistema-de-pedidos)
+Sistema de gestión de pedidos que centraliza clientes, productos, inventario, ventas y reportes, con autenticación y control de acceso.
+
+**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL
+
+### [La California](https://github.com/Al2jan7ro/LA-CALIFORNIA)
+Plataforma de contenido comunitario orientada a compartir información, opiniones y experiencias, fomentando la participación ciudadana.
+
+---
+
+## Cómo trabajo
+
+- Diseño interfaces pensando en claridad, accesibilidad y usabilidad.
+- Desarrollo aplicaciones responsive y componentes reutilizables.
+- Utilizo Git y GitHub para organizar y versionar proyectos.
+- Aplico herramientas de IA para acelerar tareas y explorar soluciones, con revisión y pruebas propias.
+- Combino conocimientos de desarrollo web con fundamentos de redes, infraestructura y soporte técnico.
+
+---
+
+<p align="center">
+  <a href="https://al2jan7ro.vercel.app">🌐 Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/al2jan7ro">LinkedIn</a> ·
+  <a href="mailto:ialejandrog15@gmail.com">Contacto</a>
+</p>
+
+<p align="center">
+  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Animación de contribuciones de GitHub" />
 </p>
