@@ -16,9 +16,9 @@
 
 ## Sobre mí
 
-Soy **Ingeniero de Sistemas y desarrollador web**, enfocado en crear experiencias digitales modernas, intuitivas y funcionales. Combino desarrollo frontend, diseño UI/UX y conocimientos de infraestructura para convertir ideas en soluciones útiles, cuidando tanto la experiencia de usuario como la calidad técnica.
+Soy **Ingeniero de Sistemas y desarrollador web**, enfocado en crear experiencias digitales modernas, intuitivas y funcionales. Combino desarrollo frontend, diseño UI/UX y conocimientos de infraestructura para crear soluciones útiles, cuidando la experiencia de usuario y la calidad técnica.
 
-Me interesa construir productos digitales bien diseñados, aprender continuamente y utilizar herramientas de IA como apoyo en mi proceso de desarrollo.
+Me interesa construir productos digitales bien diseñados y utilizar herramientas de IA como apoyo en mi proceso de desarrollo.
 
 ---
 
@@ -30,48 +30,64 @@ Me interesa construir productos digitales bien diseñados, aprender continuament
   <img src="https://skillicons.dev/icons?i=git,github,supabase,mysql,figma,ps,vercel,vscode" alt="Herramientas de desarrollo y diseño" />
 </p>
 
-**También:** GSAP · shadcn/ui · React Three Fiber · PostgreSQL · REST APIs · JWT · SEO · Responsive Design
+<p align="center">
+  <strong>También:</strong> GSAP · shadcn/ui · React Three Fiber · PostgreSQL · REST APIs · JWT · SEO
+</p>
 
 ### Desarrollo con IA
 
-Integro asistentes y agentes de desarrollo como **OpenCode, Claude y Antigravity** para apoyar la investigación, planificación, implementación y revisión de código. La IA forma parte del flujo de trabajo; las decisiones técnicas y la validación siguen siendo responsabilidad del desarrollador.
+Integro herramientas como **OpenCode, Claude y Antigravity** para apoyar la investigación, planificación, implementación y revisión de código. La IA complementa mi flujo de trabajo; el criterio técnico y la validación siguen siendo esenciales.
 
 ---
 
 ## Proyectos destacados
 
-### [LaArquitectura](https://github.com/Al2jan7ro/L_Arquitectura)
-Sitio web para un estudio de arquitectura e ingeniería civil, con diseño responsive, animaciones y una experiencia visual cuidada.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · GSAP
-
-### [NAPVisor](https://github.com/Al2jan7ro/3D-Naps-Viewer)
-Visor interactivo de modelos 3D de NAP, con visualización de equipos, gestión de puertos y herramientas para organizar información técnica.
-
-**Stack:** Next.js · Three.js · React Three Fiber · TypeScript · Supabase
-
-### [Servitel Website](https://github.com/Al2jan7ro/Servitel-website)
-Experiencia web para un proveedor de internet, con visualizaciones interactivas, recursos 3D y herramientas para presentar servicios de conectividad.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · Three.js · MapLibre
-
-### [Gavioty Pro](https://github.com/Al2jan7ro/Sistema-de-pedidos)
-Sistema de gestión de pedidos que centraliza clientes, productos, inventario, ventas y reportes, con autenticación y control de acceso.
-
-**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL
-
-### [La California](https://github.com/Al2jan7ro/LA-CALIFORNIA)
-Plataforma de contenido comunitario orientada a compartir información, opiniones y experiencias, fomentando la participación ciudadana.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ LaArquitectura</h3>
+      Sitio web para un estudio de arquitectura e ingeniería civil, con diseño responsive, animaciones y una experiencia visual cuidada.
+      <br/><br/>
+      <sub>Next.js · React · TypeScript · Tailwind CSS · GSAP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 NAPVisor</h3>
+      Visor interactivo de modelos 3D de NAP, con visualización de equipos, gestión de puertos y herramientas de organización técnica.
+      <br/><br/>
+      <sub>Next.js · Three.js · React Three Fiber · Supabase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 Servitel Website</h3>
+      Experiencia web para un proveedor de internet, con visualizaciones 3D e interfaces para presentar servicios de conectividad.
+      <br/><br/>
+      <sub>Next.js · TypeScript · Tailwind CSS · Three.js · MapLibre</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Gavioty Pro</h3>
+      Sistema de gestión de pedidos que reúne clientes, productos, inventario, ventas y reportes, con autenticación y control de acceso.
+      <br/><br/>
+      <sub>Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📰 La California</h3>
+      Plataforma de contenido comunitario para compartir información, opiniones y experiencias, promoviendo la participación ciudadana.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Cómo trabajo
+## Enfoque de trabajo
 
-- Diseño interfaces pensando en claridad, accesibilidad y usabilidad.
+- Diseño interfaces centradas en la claridad, usabilidad y accesibilidad.
 - Desarrollo aplicaciones responsive y componentes reutilizables.
-- Utilizo Git y GitHub para organizar y versionar proyectos.
-- Aplico herramientas de IA para acelerar tareas y explorar soluciones, con revisión y pruebas propias.
-- Combino conocimientos de desarrollo web con fundamentos de redes, infraestructura y soporte técnico.
+- Trabajo con Git y GitHub para mantener un flujo organizado.
+- Uso herramientas de IA para explorar soluciones y apoyar el desarrollo, con revisión y validación propias.
+- Integro conocimientos de desarrollo web, redes, infraestructura y soporte técnico.
 
 ---
 
